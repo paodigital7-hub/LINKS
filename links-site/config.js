@@ -8,7 +8,7 @@ window.LINKS = {
   // Redes
   instagram: "https://www.instagram.com/paoc.digital/",
   tiktok:    "https://www.tiktok.com/@paoc.digital",
-  youtube:   "https://www.youtube.com/watch?v=zcRHGcLbSvw&t=13s", // OJO: es un video; cámbialo por el de tu canal
+  youtube:   "https://www.youtube.com/@SoyPaoDigital", // OJO: es un video; cámbialo por el de tu canal
 
   // Hotmart
   instacheck: "",  // link de pago de InstaCheck ($27)
