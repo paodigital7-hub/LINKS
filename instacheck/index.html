@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InstaCheck · Pao Digital</title>
+<meta name="description" content="El diagnóstico más rápido y completo de las 5 áreas clave de tu Instagram.">
+<meta property="og:title" content="InstaCheck · Pao Digital">
+<meta property="og:description" content="El diagnóstico más rápido y completo de las 5 áreas clave de tu Instagram.">
+<meta property="og:image" content="/img/pao.webp">
+<meta name="theme-color" content="#5f3073">
+
+<link rel="icon" href="/img/pao.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#dcbbf2}
+section[id]{scroll-margin-top:28px}
+@keyframes llegada{0%{transform:scale(1)}30%{transform:scale(1.025)}60%{transform:scale(.995)}100%{transform:scale(1)}}
+section[id]:target{animation:llegada .7s ease-out .35s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}section[id]:target{animation:none}}
+a{color:#5f3073}a:hover{color:#485940}
+.grain{background-color:#fff9e7;background-image:radial-gradient(rgba(95,48,115,.07) 1px,transparent 1px),radial-gradient(rgba(72,89,64,.05) 1px,transparent 1px);background-size:6px 6px,11px 11px;background-position:0 0,3px 5px}
+.grid{background-image:linear-gradient(rgba(95,48,115,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(95,48,115,.12) 1px,transparent 1px);background-size:22px 22px}
+.airmail{background-image:repeating-linear-gradient(135deg,#5f3073 0 12px,#fff9e7 12px 20px,#8da633 20px 32px,#fff9e7 32px 40px)}
+input{font-family:Poppins,sans-serif}
+@keyframes vibra{0%,78%,100%{transform:rotate(0) scale(1)}80%{transform:rotate(-1.2deg) scale(1.01)}83%{transform:rotate(1.2deg) scale(1.01)}86%{transform:rotate(-0.8deg)}89%{transform:rotate(0.6deg)}92%{transform:rotate(0)}}
+@keyframes vibraSello{0%,78%,100%{transform:rotate(-3deg)}81%{transform:rotate(-8deg) scale(1.06)}84%{transform:rotate(2deg) scale(1.06)}87%{transform:rotate(-6deg)}90%{transform:rotate(-1deg)}93%{transform:rotate(-3deg)}}
+.vibra{animation:vibra 3.5s ease-in-out infinite}
+.vibra-sello{animation:vibraSello 3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.vibra,.vibra-sello{animation:none}}
+.elige{transition:transform .15s ease,box-shadow .15s ease}
+.elige:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #5f3073!important}
+.elige:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #5f3073!important}
+.elige:focus-visible{outline:3px solid #5f3073;outline-offset:3px}
+.navscroll{scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.navscroll::-webkit-scrollbar{display:none}
+.sheet{position:relative;border:2px solid #5f3073;border-radius:22px;box-shadow:6px 6px 0 #5f3073;padding:34px 16px 18px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box}
+.tab{position:absolute;top:-15px;left:16px;display:inline-flex;align-items:center;gap:6px;border:2px solid #5f3073;border-radius:999px;padding:5px 12px 5px 10px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.tab small{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:none;opacity:.85;border-left:1.5px solid currentColor;padding-left:6px}
+</style>
+
+</head>
+<body>
+<div class="grid" style="min-height:100vh;background-color:#dcbbf2;padding:24px 12px 40px;box-sizing:border-box;font-family:Poppins,sans-serif;color:#5f3073">
+<main style="max-width:440px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
+
+<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:-4px">
+<a href="/" style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;text-decoration:none;background:#fff9e7;border:2px solid #5f3073;border-radius:999px;padding:7px 14px;box-shadow:2px 2px 0 #5f3073">← Inicio</a>
+<a href="/" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none"><img src="/img/pao.webp" alt="" style="width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid #5f3073"><strong style="font-size:15px;font-weight:900;letter-spacing:-0.03em">Pao Digital</strong></a>
+</div>
+
+<div class="grain sheet" style="padding:20px 16px 18px;gap:8px;box-shadow:6px 6px 0 #ffd23f">
+<span style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#a76fbf">🔍 Esto es para ti si sientes que…</span>
+<p style="margin:0;font-size:22px;font-weight:900;letter-spacing:-0.03em;line-height:1.2">“Mi Instagram no crece y no sé qué está fallando”</p>
+<p style="margin:0;font-size:14px;line-height:1.45;font-weight:500">InstaCheck revisa las 5 áreas clave de tu perfil y te dice exactamente qué cambiar.</p>
+</div>
+
+<section id="tienda" class="sheet" style="background:#fff3c4">
+<span class="tab" style="background:#ffd23f;color:#5f3073">🔍 InstaCheck<small>pago único</small></span>
+<div style="display:flex;flex-direction:column;gap:2px">
+<h2 style="margin:0;font-size:28px;font-weight:900;letter-spacing:-0.04em;line-height:1.05">Tu diagnóstico en minutos</h2>
+
+</div>
+<div style="background:#fff9e7;border:2px solid #5f3073;border-radius:16px;overflow:hidden;box-shadow:4px 4px 0 #8da633;display:flex;flex-direction:column">
+<div style="position:relative;background-color:#5f3073;background-image:radial-gradient(rgba(220,187,242,.25) 1.5px,transparent 1.5px);background-size:14px 14px;padding:44px 22px 26px;border-bottom:2px solid #5f3073">
+<div style="position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center">
+<span style="font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:#8da633;color:#fff9e7;padding:5px 9px;border-radius:6px">Disponible ya</span>
+<span style="font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#ffd23f;color:#5f3073;padding:5px 9px;border-radius:999px">▶ Míralo en acción</span>
+</div>
+<div style="position:absolute;right:10px;bottom:10px;z-index:3;width:66px;height:66px;border-radius:50%;background:#ffd23f;border:2px solid #5f3073;box-shadow:3px 3px 0 #fff9e7;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);line-height:1"><strong style="font-size:20px;font-weight:900;letter-spacing:-0.03em">$17</strong><span style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.06em">pago único</span></div>
+<div style="background:#fff9e7;border:2px solid #fff9e7;border-radius:12px;overflow:hidden;box-shadow:6px 6px 0 #ffd23f;transform:rotate(-1.5deg)">
+<div style="display:flex;align-items:center;gap:6px;padding:7px 10px;background:#fff9e7;border-bottom:1.5px solid #dcbbf2">
+<span style="width:8px;height:8px;border-radius:50%;background:#e8706a"></span><span style="width:8px;height:8px;border-radius:50%;background:#ffd23f"></span><span style="width:8px;height:8px;border-radius:50%;background:#8da633"></span>
+<span style="flex:1;margin-left:6px;font-size:9px;font-weight:600;color:#485940;background:#fff;border:1px solid #dcbbf2;border-radius:999px;padding:3px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">InstaCheck</span>
+</div>
+<video src="/img/instacheck-demo.mp4" poster="/img/instacheck-poster.webp" autoplay="" muted="" loop="" playsinline="" aria-label="Demostración de InstaCheck: subes tu captura y recibes tu ficha con puntajes" style="display:block;width:100%;aspect-ratio:720 / 694;object-fit:cover;background:#fff9e7"></video>
+</div>
+</div>
+<div style="padding:16px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px"><span style="flex:0 0 40px;height:40px;border-radius:10px;background:#5f3073;display:flex;align-items:center;justify-content:center;font-size:20px">🔍</span><div style="display:flex;flex-direction:column"><span style="font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#485940">Diagnóstico de Instagram</span><strong style="font-size:22px;font-weight:900;letter-spacing:-0.03em;line-height:1.05">InstaCheck</strong></div></div>
+<p style="margin:0;font-size:14px;line-height:1.45">El diagnóstico <strong style="font-weight:800">más rápido y completo</strong> de las 5 áreas más importantes de tu Instagram, con <strong style="font-weight:800">los cambios clave que debes hacer.</strong></p>
+<a href="https://pay.hotmart.com/R108914341K?checkoutMode=10" target="_blank" rel="noopener" style="display:block;text-align:center;margin-top:2px;font-size:15px;font-weight:800;text-decoration:none;background:#5f3073;color:#fff9e7;padding:13px;border-radius:12px">🛒 Quiero mi diagnóstico · $17</a>
+</div>
+</div>
+</section>
+
+<section class="sheet" style="background:#f3e6fb;gap:10px">
+<span class="tab" style="background:#5f3073;color:#fff9e7">¿No es lo que buscabas?</span>
+<p style="margin:0;font-size:13px;font-weight:600">Quizá lo tuyo es esto:</p>
+<a href="/comunidad" class="elige" style="display:grid;grid-template-columns:40px 1fr 30px;gap:10px;align-items:center;background:#fff;border:2px solid #5f3073;border-radius:14px;padding:10px;box-shadow:3px 3px 0 #5f3073;text-decoration:none;color:#5f3073">
+<span aria-hidden="true" style="width:40px;height:40px;border-radius:10px;background:#dcbbf2;display:flex;align-items:center;justify-content:center;font-size:20px">🤝</span>
+<span style="font-size:14px;font-weight:800;line-height:1.3">“Sé lo que tengo que hacer, pero me cuesta hacerlo sola”</span>
+<span aria-hidden="true" style="width:30px;height:30px;border-radius:50%;background:#5f3073;color:#fff9e7;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">→</span>
+</a>
+<a href="/asesorias" class="elige" style="display:grid;grid-template-columns:40px 1fr 30px;gap:10px;align-items:center;background:#fff;border:2px solid #5f3073;border-radius:14px;padding:10px;box-shadow:3px 3px 0 #5f3073;text-decoration:none;color:#5f3073">
+<span aria-hidden="true" style="width:40px;height:40px;border-radius:10px;background:#e7eccf;display:flex;align-items:center;justify-content:center;font-size:20px">🎯</span>
+<span style="font-size:14px;font-weight:800;line-height:1.3">“Quiero que me digas exactamente qué hacer”</span>
+<span aria-hidden="true" style="width:30px;height:30px;border-radius:50%;background:#5f3073;color:#fff9e7;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">→</span>
+</a>
+</section>
+
+<footer style="display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding-top:4px">
+<strong style="font-size:15px;font-weight:900;letter-spacing:-0.03em">Pao Digital</strong>
+<span style="font-size:11px;color:#485940">paodigital.net</span>
+</footer>
+
+</main>
+</div>
+</body>
+</html>

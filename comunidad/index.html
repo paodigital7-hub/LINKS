@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Content Room · Pao Digital</title>
+<meta name="description" content="La comunidad de Pao Digital para crear acompañada. Únete a la lista de espera.">
+<meta property="og:title" content="The Content Room · Pao Digital">
+<meta property="og:description" content="La comunidad de Pao Digital para crear acompañada. Únete a la lista de espera.">
+<meta property="og:image" content="/img/pao.webp">
+<meta name="theme-color" content="#5f3073">
+
+<link rel="icon" href="/img/pao.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+<style>
+html{scroll-behavior:smooth}
+body{margin:0;background:#dcbbf2}
+section[id]{scroll-margin-top:28px}
+@keyframes llegada{0%{transform:scale(1)}30%{transform:scale(1.025)}60%{transform:scale(.995)}100%{transform:scale(1)}}
+section[id]:target{animation:llegada .7s ease-out .35s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}section[id]:target{animation:none}}
+a{color:#5f3073}a:hover{color:#485940}
+.grain{background-color:#fff9e7;background-image:radial-gradient(rgba(95,48,115,.07) 1px,transparent 1px),radial-gradient(rgba(72,89,64,.05) 1px,transparent 1px);background-size:6px 6px,11px 11px;background-position:0 0,3px 5px}
+.grid{background-image:linear-gradient(rgba(95,48,115,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(95,48,115,.12) 1px,transparent 1px);background-size:22px 22px}
+.airmail{background-image:repeating-linear-gradient(135deg,#5f3073 0 12px,#fff9e7 12px 20px,#8da633 20px 32px,#fff9e7 32px 40px)}
+input{font-family:Poppins,sans-serif}
+@keyframes vibra{0%,78%,100%{transform:rotate(0) scale(1)}80%{transform:rotate(-1.2deg) scale(1.01)}83%{transform:rotate(1.2deg) scale(1.01)}86%{transform:rotate(-0.8deg)}89%{transform:rotate(0.6deg)}92%{transform:rotate(0)}}
+@keyframes vibraSello{0%,78%,100%{transform:rotate(-3deg)}81%{transform:rotate(-8deg) scale(1.06)}84%{transform:rotate(2deg) scale(1.06)}87%{transform:rotate(-6deg)}90%{transform:rotate(-1deg)}93%{transform:rotate(-3deg)}}
+.vibra{animation:vibra 3.5s ease-in-out infinite}
+.vibra-sello{animation:vibraSello 3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.vibra,.vibra-sello{animation:none}}
+.elige{transition:transform .15s ease,box-shadow .15s ease}
+.elige:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #5f3073!important}
+.elige:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #5f3073!important}
+.elige:focus-visible{outline:3px solid #5f3073;outline-offset:3px}
+.navscroll{scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.navscroll::-webkit-scrollbar{display:none}
+.sheet{position:relative;border:2px solid #5f3073;border-radius:22px;box-shadow:6px 6px 0 #5f3073;padding:34px 16px 18px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box}
+.tab{position:absolute;top:-15px;left:16px;display:inline-flex;align-items:center;gap:6px;border:2px solid #5f3073;border-radius:999px;padding:5px 12px 5px 10px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.tab small{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:none;opacity:.85;border-left:1.5px solid currentColor;padding-left:6px}
+</style>
+<style>
+form .ok{display:none}
+form.done .ok{display:block}
+form.done label,form.done button,form.done .msg{display:none}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<div class="grid" style="min-height:100vh;background-color:#dcbbf2;padding:24px 12px 40px;box-sizing:border-box;font-family:Poppins,sans-serif;color:#5f3073">
+<main style="max-width:440px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
+
+<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:-4px">
+<a href="/" style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;text-decoration:none;background:#fff9e7;border:2px solid #5f3073;border-radius:999px;padding:7px 14px;box-shadow:2px 2px 0 #5f3073">← Inicio</a>
+<a href="/" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none"><img src="/img/pao.webp" alt="" style="width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid #5f3073"><strong style="font-size:15px;font-weight:900;letter-spacing:-0.03em">Pao Digital</strong></a>
+</div>
+
+<div class="grain sheet" style="padding:20px 16px 18px;gap:8px;box-shadow:6px 6px 0 #ffd23f">
+<span style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#a76fbf">🤝 Esto es para ti si sientes que…</span>
+<p style="margin:0;font-size:22px;font-weight:900;letter-spacing:-0.03em;line-height:1.2">“Sé lo que tengo que hacer, pero me cuesta hacerlo sola”</p>
+<p style="margin:0;font-size:14px;line-height:1.45;font-weight:500">No te falta información: te falta un espacio para crear acompañada y sin pena. Eso es The Content Room.</p>
+</div>
+
+<section id="comunidad" style="position:relative;background:#5f3073;color:#fff9e7;border:2px solid #5f3073;border-radius:22px;padding:32px 16px 18px;box-shadow:6px 6px 0 #8da633;display:flex;flex-direction:column;gap:14px">
+<div style="position:absolute;top:-14px;right:16px;background:#ffd23f;color:#5f3073;font-size:11px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px;transform:rotate(4deg);border:2px solid #5f3073">⭐ Lo más pedido</div>
+<p style="margin:0;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#dcbbf2">Mi comunidad</p>
+<div style="display:flex;flex-direction:column;gap:6px">
+<h2 style="margin:0;font-size:36px;font-weight:900;letter-spacing:-0.045em;line-height:.95;color:#8da633">The Content Room</h2>
+<p style="margin:0;font-size:18px;font-weight:500;line-height:1.25">Deja de crear <strong style="font-weight:800">a escondidas.</strong></p>
+</div>
+<img src="/img/content-room.webp" alt="Pao en su cuarto de contenido, con una cinta de en construcción" style="display:block;width:100%;aspect-ratio:1721 / 914;object-fit:cover;border-radius:12px;background:#fff9e7;border:3px solid #fff9e7;transform:rotate(-2deg)">
+<ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:10px;font-size:14px;line-height:1.4">
+<li style="display:grid;grid-template-columns:22px 1fr;gap:6px"><span>⭐</span><span>Clases paso a paso para crear contenido que vende</span></li>
+<li style="display:grid;grid-template-columns:22px 1fr;gap:6px"><span>⭐</span><span>Llamadas en vivo para resolver tus dudas</span></li>
+<li style="display:grid;grid-template-columns:22px 1fr;gap:6px"><span>⭐</span><span>Otras creadoras que van en tu mismo camino</span></li>
+<li style="display:grid;grid-template-columns:22px 1fr;gap:6px"><span>⭐</span><span>Análisis de referentes, masterclasses, auditorías en vivo y más</span></li>
+<li style="display:grid;grid-template-columns:22px 1fr;gap:6px"><span>⭐</span><span><strong style="font-weight:800">Bonus anual:</strong> InstaCheck de autodiagnóstico</span></li>
+</ul>
+<form data-lista="lista-espera" class="vibra" style="background:#ffd23f;color:#5f3073;border:2px solid #5f3073;border-radius:16px;padding:18px 16px 16px;box-shadow:4px 4px 0 #fff9e7;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px">
+<span style="flex:0 0 40px;height:40px;border-radius:10px;background:#5f3073;display:flex;align-items:center;justify-content:center;font-size:20px">🔒</span>
+<p style="margin:0;font-size:17px;font-weight:900;letter-spacing:-0.02em;line-height:1.15">La comunidad está cerrada por ahora</p>
+</div>
+<p style="margin:0;font-size:13px;line-height:1.45;font-weight:500">Entra a la lista de espera y sé de las primeras en enterarte cuando abra. <strong style="font-weight:800">Precio de lanzamiento: $47/mes.</strong></p>
+<label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700">Nombre<input type="text" name="nombre" autocomplete="given-name" required style="height:44px;border:2px solid #5f3073;border-radius:10px;padding:0 12px;font-size:14px;background:#fff"></label>
+<label style="display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:700">Correo<input type="email" name="email" autocomplete="email" required style="height:44px;border:2px solid #5f3073;border-radius:10px;padding:0 12px;font-size:14px;background:#fff"></label>
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+<p class="msg" role="alert" style="margin:0;font-size:12px;font-weight:700;color:#b3261e"></p>
+<button type="submit" style="height:50px;border:none;border-radius:12px;background:#5f3073;color:#fff9e7;font-family:Poppins,sans-serif;font-weight:800;font-size:15px;cursor:pointer">Unirme a la lista de espera →</button>
+<p class="ok" style="margin:0;font-size:15px;font-weight:800;line-height:1.4">¡Listo, ya estás en la lista! 💜 Revisa tu correo.</p>
+</form>
+</section>
+
+<section class="sheet" style="background:#f3e6fb;gap:10px">
+<span class="tab" style="background:#5f3073;color:#fff9e7">¿No es lo que buscabas?</span>
+<p style="margin:0;font-size:13px;font-weight:600">Quizá lo tuyo es esto:</p>
+<a href="/asesorias" class="elige" style="display:grid;grid-template-columns:40px 1fr 30px;gap:10px;align-items:center;background:#fff;border:2px solid #5f3073;border-radius:14px;padding:10px;box-shadow:3px 3px 0 #5f3073;text-decoration:none;color:#5f3073">
+<span aria-hidden="true" style="width:40px;height:40px;border-radius:10px;background:#e7eccf;display:flex;align-items:center;justify-content:center;font-size:20px">🎯</span>
+<span style="font-size:14px;font-weight:800;line-height:1.3">“Quiero que me digas exactamente qué hacer”</span>
+<span aria-hidden="true" style="width:30px;height:30px;border-radius:50%;background:#5f3073;color:#fff9e7;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">→</span>
+</a>
+<a href="/instacheck" class="elige" style="display:grid;grid-template-columns:40px 1fr 30px;gap:10px;align-items:center;background:#fff;border:2px solid #5f3073;border-radius:14px;padding:10px;box-shadow:3px 3px 0 #5f3073;text-decoration:none;color:#5f3073">
+<span aria-hidden="true" style="width:40px;height:40px;border-radius:10px;background:#fff3c4;display:flex;align-items:center;justify-content:center;font-size:20px">🔍</span>
+<span style="font-size:14px;font-weight:800;line-height:1.3">“Mi Instagram no crece y no sé qué está fallando”</span>
+<span aria-hidden="true" style="width:30px;height:30px;border-radius:50%;background:#5f3073;color:#fff9e7;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900">→</span>
+</a>
+</section>
+
+<footer style="display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding-top:4px">
+<strong style="font-size:15px;font-weight:900;letter-spacing:-0.03em">Pao Digital</strong>
+<span style="font-size:11px;color:#485940">paodigital.net</span>
+</footer>
+
+</main>
+</div>
+<script src="/config.js"></script>
+<script>
+document.querySelectorAll("[data-link]").forEach(function (a) {
+  var url = (window.LINKS || {})[a.dataset.link];
+  if (url) a.href = url; else a.hidden = true;
+});
+document.querySelectorAll("[data-copiar]").forEach(function (btn) {
+  var t;
+  btn.addEventListener("click", function () {
+    var code = btn.dataset.copiar;
+    function ok() { btn.textContent = "¡Copiado! ✓"; clearTimeout(t); t = setTimeout(function () { btn.textContent = "Copiar"; }, 2000); }
+    if (navigator.clipboard) navigator.clipboard.writeText(code).then(ok, ok); else ok();
+  });
+});
+document.querySelectorAll("form[data-lista]").forEach(function (form) {
+  var btn = form.querySelector("button[type=submit]");
+  var msg = form.querySelector(".msg");
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    msg.textContent = "";
+    btn.disabled = true;
+    var texto = btn.textContent;
+    btn.textContent = "Enviando…";
+    fetch("/api/suscribir", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ lista: form.dataset.lista, nombre: form.nombre.value, email: form.email.value, website: form.website.value })
+    })
+      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok && d.ok, d: d }; }); })
+      .then(function (res) {
+        if (res.ok) { form.classList.add("done"); return; }
+        msg.textContent = (res.d && res.d.error === "Revisa tu correo") ? "Revisa que tu correo esté bien escrito." : "Algo falló. Intenta de nuevo en un momento.";
+      })
+      .catch(function () { msg.textContent = "Algo falló. Intenta de nuevo en un momento."; })
+      .finally(function () { btn.disabled = false; btn.textContent = texto; });
+  });
+});
+</script>
+</body>
+</html>
