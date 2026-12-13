@@ -3,225 +3,102 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pao Digital · @paoc.digital</title>
-<meta name="description" content="Estrategia de contenido para crear, crecer y vender en redes. Comunidad, recursos gratis, InstaCheck y asesorías 1 a 1.">
-<meta property="og:title" content="Pao Digital · @paoc.digital">
-<meta property="og:description" content="Toma eso que piensas y hazlo contenido.">
-<meta property="og:image" content="/img/content-room.webp">
+<title>InstaCheck · Pao Digital</title>
+<meta name="description" content="El diagnóstico más rápido y completo de las 5 áreas clave de tu Instagram.">
+<meta property="og:title" content="InstaCheck · Pao Digital">
+<meta property="og:description" content="El diagnóstico más rápido y completo de las 5 áreas clave de tu Instagram.">
+<meta property="og:image" content="/img/pao.webp">
+<meta name="theme-color" content="#5f3073">
+
 <link rel="icon" href="/img/pao.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
 <style>
-:root{--morado:#5f3073;--lila:#a76fbf;--lavanda:#dcbbf2;--olivo:#485940;--lima:#8da633;--crema:#fff9e7}
-*{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;font-family:Poppins,sans-serif;color:var(--morado);background-color:var(--lavanda);
-  background-image:linear-gradient(rgba(95,48,115,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(95,48,115,.12) 1px,transparent 1px);background-size:22px 22px}
-a{color:var(--morado)}
-.wrap{padding:24px 12px 40px}
-main{max-width:440px;margin:0 auto;border:2px solid var(--morado);border-radius:22px;box-shadow:8px 8px 0 var(--morado);padding:28px 20px 24px;display:flex;flex-direction:column;gap:30px;
-  background-color:var(--crema);background-image:radial-gradient(rgba(95,48,115,.07) 1px,transparent 1px),radial-gradient(rgba(72,89,64,.05) 1px,transparent 1px);background-size:6px 6px,11px 11px;background-position:0 0,3px 5px}
-.serif{font-family:"Times New Roman",Times,serif;font-style:italic;font-weight:400;letter-spacing:0}
-h1,h2,p{margin:0}
-h2{font-size:26px;font-weight:900;letter-spacing:-.04em}
-h2 .serif{font-size:28px}
-.muted{font-size:13px;color:var(--olivo);line-height:1.4}
-.pill{font-size:12px;font-weight:700;text-decoration:none;padding:7px 12px;border:2px solid var(--morado);border-radius:999px;background:var(--crema)}
-.row{display:flex;gap:8px;flex-wrap:wrap;justify-content:center}
-.stack{display:flex;flex-direction:column;gap:12px}
-.card{background:var(--crema);border:2px solid var(--morado);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
-.btn{align-self:flex-start;margin-top:4px;font-size:14px;font-weight:800;text-decoration:none;background:var(--morado);color:var(--crema);padding:10px 14px;border-radius:10px}
-.price-row{display:flex;justify-content:space-between;gap:10px;align-items:baseline}
-.price-row strong{font-size:17px;font-weight:900}
-.price-row span{font-size:14px;font-weight:800}
-.meta{font-size:12px;font-weight:700;color:var(--olivo)}
-.desc{font-size:13px;line-height:1.4}
-.badge{align-self:flex-start;font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:4px 8px;border-radius:6px}
-form{display:flex;flex-direction:column;gap:10px}
-label{display:flex;flex-direction:column;gap:4px;font-size:12px;font-weight:600}
-input{height:44px;border:2px solid var(--morado);border-radius:10px;padding:0 12px;font-size:16px;font-family:inherit;background:#fff;color:var(--morado)}
-button{height:48px;border:none;border-radius:10px;font-family:inherit;font-weight:800;font-size:15px;cursor:pointer}
-button:disabled{opacity:.6;cursor:wait}
-.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.msg{font-size:13px;font-weight:700;min-height:1em}
-.ok-box{display:none;text-align:center;font-weight:800;font-size:15px;padding:18px 8px;line-height:1.4}
-form.done .field,form.done button{display:none}
-form.done .ok-box{display:block}
-[hidden]{display:none!important}
+body{margin:0;background:#dcbbf2}
+section[id]{scroll-margin-top:28px}
+@keyframes llegada{0%{transform:scale(1)}30%{transform:scale(1.025)}60%{transform:scale(.995)}100%{transform:scale(1)}}
+section[id]:target{animation:llegada .7s ease-out .35s}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}section[id]:target{animation:none}}
+a{color:#5f3073}a:hover{color:#485940}
+.grain{background-color:#fff9e7;background-image:radial-gradient(rgba(95,48,115,.07) 1px,transparent 1px),radial-gradient(rgba(72,89,64,.05) 1px,transparent 1px);background-size:6px 6px,11px 11px;background-position:0 0,3px 5px}
+.grid{background-image:linear-gradient(rgba(95,48,115,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(95,48,115,.12) 1px,transparent 1px);background-size:22px 22px}
+.airmail{background-image:repeating-linear-gradient(135deg,#5f3073 0 12px,#fff9e7 12px 20px,#8da633 20px 32px,#fff9e7 32px 40px)}
+input{font-family:Poppins,sans-serif}
+@keyframes vibra{0%,78%,100%{transform:rotate(0) scale(1)}80%{transform:rotate(-1.2deg) scale(1.01)}83%{transform:rotate(1.2deg) scale(1.01)}86%{transform:rotate(-0.8deg)}89%{transform:rotate(0.6deg)}92%{transform:rotate(0)}}
+@keyframes vibraSello{0%,78%,100%{transform:rotate(-3deg)}81%{transform:rotate(-8deg) scale(1.06)}84%{transform:rotate(2deg) scale(1.06)}87%{transform:rotate(-6deg)}90%{transform:rotate(-1deg)}93%{transform:rotate(-3deg)}}
+.vibra{animation:vibra 3.5s ease-in-out infinite}
+.vibra-sello{animation:vibraSello 3s ease-in-out infinite}
+@media (prefers-reduced-motion:reduce){.vibra,.vibra-sello{animation:none}}
+.elige{transition:transform .15s ease,box-shadow .15s ease}
+.elige:hover{transform:translate(-1px,-1px);box-shadow:6px 6px 0 #5f3073!important}
+.elige:active{transform:translate(3px,3px);box-shadow:1px 1px 0 #5f3073!important}
+.elige:focus-visible{outline:3px solid #5f3073;outline-offset:3px}
+.navscroll{scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}
+.navscroll::-webkit-scrollbar{display:none}
+.sheet{position:relative;border:2px solid #5f3073;border-radius:22px;box-shadow:6px 6px 0 #5f3073;padding:34px 16px 18px;display:flex;flex-direction:column;gap:14px;box-sizing:border-box}
+.tab{position:absolute;top:-15px;left:16px;display:inline-flex;align-items:center;gap:6px;border:2px solid #5f3073;border-radius:999px;padding:5px 12px 5px 10px;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.tab small{font-size:10px;font-weight:700;letter-spacing:.04em;text-transform:none;opacity:.85;border-left:1.5px solid currentColor;padding-left:6px}
 </style>
+
 </head>
 <body>
-<div class="wrap">
-<main>
+<div class="grid" style="min-height:100vh;background-color:#dcbbf2;padding:24px 12px 40px;box-sizing:border-box;font-family:Poppins,sans-serif;color:#5f3073">
+<main style="max-width:440px;margin:0 auto;display:flex;flex-direction:column;gap:36px">
 
-<header style="display:flex;flex-direction:column;align-items:center;gap:12px;text-align:center;position:relative">
-  <div aria-hidden="true" style="position:absolute;top:-6px;left:50%;width:92px;height:22px;margin-left:-46px;background:rgba(141,166,51,.75);transform:rotate(-5deg);z-index:2"></div>
-  <img src="/img/pao.webp" alt="Pao, de Pao Digital" width="118" height="118" style="border-radius:50%;object-fit:cover;background:var(--lila);border:4px solid var(--crema);box-shadow:0 0 0 2px var(--morado),5px 5px 0 2px var(--morado)">
-  <div style="display:flex;flex-direction:column;gap:2px">
-    <h1 style="font-size:34px;font-weight:900;letter-spacing:-.04em;line-height:1">Pao <span class="serif" style="font-size:38px">Digital</span></h1>
-    <p style="font-size:13px;font-weight:600;color:var(--olivo)">@paoc.digital</p>
-  </div>
-  <p style="font-size:15px;line-height:1.45;font-weight:500;max-width:340px">Toma eso que piensas y hazlo contenido. Te enseño la estrategia para crear, crecer y <span class="serif" style="font-size:18px">vender</span> en redes.</p>
-  <div class="row">
-    <a class="pill" data-link="instagram" target="_blank" rel="noopener">Instagram</a>
-    <a class="pill" data-link="tiktok" target="_blank" rel="noopener">TikTok</a>
-    <a class="pill" data-link="youtube" target="_blank" rel="noopener">YouTube</a>
-  </div>
-  <a href="#marcas" style="font-size:12px;font-weight:700;color:var(--crema);background:var(--olivo);text-decoration:none;padding:8px 14px;border-radius:999px">¿Eres marca? Colaboremos →</a>
-</header>
+<div style="display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:-4px">
+<a href="/" style="display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;text-decoration:none;background:#fff9e7;border:2px solid #5f3073;border-radius:999px;padding:7px 14px;box-shadow:2px 2px 0 #5f3073">← Inicio</a>
+<a href="/" style="display:inline-flex;align-items:center;gap:8px;text-decoration:none"><img src="/img/pao.webp" alt="" style="width:34px;height:34px;border-radius:50%;object-fit:cover;border:2px solid #5f3073"><strong style="font-size:15px;font-weight:900;letter-spacing:-0.03em">Pao Digital</strong></a>
+</div>
 
-<nav aria-label="Secciones" class="row" style="gap:6px;border-top:2px dashed var(--lila);border-bottom:2px dashed var(--lila);padding:12px 0">
-  <a href="#comunidad" style="font-size:12px;font-weight:800;text-decoration:none;padding:6px 10px;background:var(--lima);color:var(--crema);border-radius:8px">Comunidad</a>
-  <a href="#gratis" style="font-size:12px;font-weight:800;text-decoration:none;padding:6px 10px">Gratis</a>
-  <a href="#tienda" style="font-size:12px;font-weight:800;text-decoration:none;padding:6px 10px">Tienda</a>
-  <a href="#asesorias" style="font-size:12px;font-weight:800;text-decoration:none;padding:6px 10px">Asesorías</a>
-  <a href="#marcas" style="font-size:12px;font-weight:800;text-decoration:none;padding:6px 10px">Marcas</a>
-</nav>
+<div class="grain sheet" style="padding:20px 16px 18px;gap:8px;box-shadow:6px 6px 0 #ffd23f">
+<span style="font-size:11px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#a76fbf">🔍 Qué es InstaCheck</span>
+<p style="margin:0;font-size:22px;font-weight:900;letter-spacing:-0.03em;line-height:1.2">Mi cerebro de estratega, convertido en una herramienta</p>
+<p style="margin:0;font-size:14px;line-height:1.5;font-weight:500">InstaCheck es una herramienta que creé para analizar las <strong style="font-weight: 800">5 partes clave de tu perfil de Instagram</strong> como lo haría yo.</p><div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:2px"><span style="font-size: 11.5px; font-weight: 800; background: rgb(255, 243, 196); border: 1.5px solid rgb(95, 48, 115); border-radius: 999px; padding: 4px 10px">1. Perfil</span><span style="font-size: 11.5px; font-weight: 800; background: rgb(255, 243, 196); border: 1.5px solid rgb(95, 48, 115); border-radius: 999px; padding: 4px 10px">2. Feed</span><span style="font-size: 11.5px; font-weight: 800; background: rgb(255, 243, 196); border: 1.5px solid rgb(95, 48, 115); border-radius: 999px; padding: 4px 10px">3. Hooks</span><span style="font-size: 11.5px; font-weight: 800; background: rgb(255, 243, 196); border: 1.5px solid rgb(95, 48, 115); border-radius: 999px; padding: 4px 10px">4. Historias</span><span style="font-size: 11.5px; font-weight: 800; background: rgb(255, 243, 196); border: 1.5px solid rgb(95, 48, 115); border-radius: 999px; padding: 4px 10px">5. Embudo</span></div>
+</div>
 
-<section id="comunidad" style="position:relative;background:var(--morado);color:var(--crema);border-radius:18px;padding:30px 20px 22px;box-shadow:6px 6px 0 var(--lima);display:flex;flex-direction:column;gap:14px">
-  <div style="position:absolute;top:-14px;right:18px;background:var(--lima);color:var(--crema);font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;transform:rotate(5deg);border:2px solid var(--crema)">Prelanzamiento</div>
-  <p style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lavanda)">Mi comunidad</p>
-  <h2 style="font-size:36px;letter-spacing:-.045em;line-height:.95;color:var(--lima)">The Content Room</h2>
-  <p><span class="serif" style="font-size:24px">Deja de crear a escondidas.</span></p>
-  <img src="/img/content-room.webp" alt="Pao en su cuarto de contenido, con una cinta de en construcción" width="1000" height="531" style="display:block;width:100%;height:auto;border-radius:12px;background:var(--crema);border:3px solid var(--crema);transform:rotate(-2deg)">
-  <ul style="margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.4">
-    <li>✦ Clases paso a paso para crear contenido que vende</li>
-    <li>✦ Llamadas en vivo para resolver tus dudas</li>
-    <li>✦ Otras creadoras que van en tu mismo camino</li>
-    <li>✦ Análisis de referentes, masterclasses, auditorías en vivo y más</li>
-    <li>✦ Bonus en la membresía anual: InstaCheck de autodiagnóstico</li>
-  </ul>
-  <form data-lista="lista-espera" style="background:var(--crema);color:var(--morado);border-radius:14px;padding:16px;position:relative">
-    <p style="font-size:15px;font-weight:800">Por ahora la comunidad está cerrada</p>
-    <p style="font-size:13px;line-height:1.45">Entra a la lista de espera y sé de las primeras en enterarte cuando abra. Precio de lanzamiento: $47/mes.</p>
-    <label class="field">Nombre<input type="text" name="nombre" autocomplete="given-name" required></label>
-    <label class="field">Correo<input type="email" name="email" autocomplete="email" required></label>
-    <label class="hp" aria-hidden="true">Sitio web<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-    <button type="submit" style="background:var(--lima);color:var(--crema)">Unirme a la lista de espera</button>
-    <p class="msg" role="status"></p>
-    <div class="ok-box">¡Listo, ya estás en la lista! 💜<br><span style="font-weight:600;font-size:13px">Revisa tu correo: te acabo de escribir.</span></div>
-  </form>
+<section id="tienda" class="sheet" style="background:#fff3c4">
+<span class="tab" style="background:#ffd23f;color:#5f3073">🔍 InstaCheck<small>pago único</small></span>
+<div style="display:flex;flex-direction:column;gap:2px">
+
+
+</div>
+<div style="background:#fff9e7;border:2px solid #5f3073;border-radius:16px;overflow:hidden;box-shadow:4px 4px 0 #8da633;display:flex;flex-direction:column">
+<div style="position:relative;background-color:#5f3073;background-image:radial-gradient(rgba(220,187,242,.25) 1.5px,transparent 1.5px);background-size:14px 14px;padding:44px 22px 26px;border-bottom:2px solid #5f3073">
+<div style="position:absolute;top:12px;left:12px;right:12px;display:flex;justify-content:space-between;align-items:center">
+<span style="font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;background:#8da633;color:#fff9e7;padding:5px 9px;border-radius:6px">Disponible ya</span>
+<span style="font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:#ffd23f;color:#5f3073;padding:5px 9px;border-radius:999px">▶ Míralo en acción</span>
+</div>
+<div style="position:absolute;right:10px;bottom:10px;z-index:3;width:66px;height:66px;border-radius:50%;background:#ffd23f;border:2px solid #5f3073;box-shadow:3px 3px 0 #fff9e7;display:flex;flex-direction:column;align-items:center;justify-content:center;transform:rotate(10deg);line-height:1"><strong style="font-size:20px;font-weight:900;letter-spacing:-0.03em">$17</strong><span style="font-size:8px;font-weight:800;text-transform:uppercase;letter-spacing:.06em">pago único</span></div>
+<div style="background:#fff9e7;border:2px solid #fff9e7;border-radius:12px;overflow:hidden;box-shadow:6px 6px 0 #ffd23f;transform:rotate(-1.5deg)">
+<div style="display:flex;align-items:center;gap:6px;padding:7px 10px;background:#fff9e7;border-bottom:1.5px solid #dcbbf2">
+<span style="width:8px;height:8px;border-radius:50%;background:#e8706a"></span><span style="width:8px;height:8px;border-radius:50%;background:#ffd23f"></span><span style="width:8px;height:8px;border-radius:50%;background:#8da633"></span>
+<span style="flex:1;margin-left:6px;font-size:9px;font-weight:600;color:#485940;background:#fff;border:1px solid #dcbbf2;border-radius:999px;padding:3px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">InstaCheck</span>
+</div>
+<video src="/img/instacheck-demo.mp4" poster="/img/instacheck-poster.webp" autoplay="" muted="" loop="" playsinline="" aria-label="Demostración de InstaCheck: subes tu captura y recibes tu ficha con puntajes" style="display:block;width:100%;aspect-ratio:720 / 694;object-fit:cover;background:#fff9e7"></video>
+</div>
+</div>
+<div style="padding:16px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;align-items:center;gap:10px"><span style="flex:0 0 40px;height:40px;border-radius:10px;background:#5f3073;display:flex;align-items:center;justify-content:center;font-size:20px">🔍</span><div style="display:flex;flex-direction:column"><span style="font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:#485940">Diagnóstico de Instagram</span><strong style="font-size:22px;font-weight:900;letter-spacing:-0.03em;line-height:1.05">InstaCheck</strong></div></div>
+<p style="margin:0;font-size:14px;line-height:1.45">El diagnóstico <strong style="font-weight:800">más rápido y completo</strong> de las 5 áreas más importantes de tu Instagram, con <strong style="font-weight:800">los cambios clave que debes hacer.</strong></p>
+<a href="https://pay.hotmart.com/R108914341K?checkoutMode=10" target="_blank" rel="noopener" style="display: block; text-align: center; margin-top: 2px; font-size: 15px; font-weight: 800; text-decoration: none; color: #5f3073; padding: 13px; border-radius: 12px; background-color: #ffd23f; border-style: solid; border-width: 1px; border-color: #141413">🛒 Quiero mi diagnóstico · $17</a>
+</div>
+</div>
 </section>
 
-<section id="gratis" class="stack">
-  <h2>Gratis <span class="serif">para ti</span></h2>
-  <a data-link="hooks" target="_blank" rel="noopener" style="display:flex;gap:14px;align-items:center;text-decoration:none;background:var(--crema);border:2px solid var(--morado);border-radius:14px;padding:14px;box-shadow:4px 4px 0 var(--lila)">
-    <span aria-hidden="true" style="flex:0 0 46px;height:46px;border-radius:10px;background:var(--lima);color:var(--crema);display:flex;align-items:center;justify-content:center;font-weight:900;font-size:20px">H</span>
-    <span style="display:flex;flex-direction:column;gap:2px"><strong style="font-size:15px;font-weight:800">Generador de hooks</strong><span style="font-size:13px;line-height:1.35;color:var(--olivo)">Escribe el gancho de tu próximo video en un minuto.</span></span>
-  </a>
-  <form data-lista="newsletter" style="background:var(--lavanda);border:2px solid var(--morado);border-radius:14px;padding:16px">
-    <p style="font-size:15px;font-weight:800">Mis correos (los que no subo a redes)</p>
-    <p style="font-size:13px;line-height:1.45">Novedades del mundo digital aplicadas a <strong style="font-weight:800">MARCAS PERSONALES</strong>: nuevas funciones, herramientas y tendencias, y cómo usarlas en tu contenido.</p>
-    <label class="field">Nombre<input type="text" name="nombre" autocomplete="given-name" required></label>
-    <label class="field">Correo<input type="email" name="email" autocomplete="email" required></label>
-    <label class="hp" aria-hidden="true">Sitio web<input type="text" name="website" tabindex="-1" autocomplete="off"></label>
-    <button type="submit" style="background:var(--morado);color:var(--crema)">Quiero estar en la lista</button>
-    <p class="msg" role="status"></p>
-    <div class="ok-box">¡Bienvenida! 💜<br><span style="font-weight:600;font-size:13px">Revisa tu correo, ahí te espera el primero.</span></div>
-  </form>
+<section class="sheet" style="background:#f3e6fb;gap:10px">
+<span class="tab" style="background:#5f3073;color:#fff9e7">¿No es lo que buscabas?</span>
+<p style="margin:0;font-size:13px;font-weight:600">Quizá lo tuyo es esto:</p>
+<a href="/comunidad" class="elige" style="display:grid;grid-template-columns:40px 1fr 30px;gap:10px;align-items:center;background:#fff;border:2px solid #5f3073;border-radius:14px;padding:10px;box-shadow:3px 3px 0 #5f3073;text-decoration:none;color:#5f3073"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: rgb(220, 187, 242); display: flex; align-items: center; justify-content: center; font-size: 20px">🤝</span><span style="display: flex; flex-direction: column; align-items: flex-start; gap: 5px"><span style="font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; background: rgb(95, 48, 115); color: rgb(255, 249, 231); padding: 3px 8px; border-radius: 999px">Comunidad en Skool</span><span style="font-size: 14px; font-weight: 800; line-height: 1.3; letter-spacing: -0.01em">"Quiero tener seguidores que se conviertan en clientes"</span></span><span aria-hidden="true" style="width: 30px; height: 30px; border-radius: 50%; background: rgb(95, 48, 115); color: rgb(255, 249, 231); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900">→</span></a>
+<a href="/asesorias" class="elige" style="display:grid;grid-template-columns:40px 1fr 30px;gap:10px;align-items:center;background:#fff;border:2px solid #5f3073;border-radius:14px;padding:10px;box-shadow:3px 3px 0 #5f3073;text-decoration:none;color:#5f3073"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 10px; background: rgb(231, 236, 207); display: flex; align-items: center; justify-content: center; font-size: 20px">🎯</span><span style="display: flex; flex-direction: column; align-items: flex-start; gap: 5px"><span style="font-size: 10px; letter-spacing: 0.08em; text-transform: uppercase; background: rgb(95, 48, 115); color: rgb(255, 249, 231); padding: 3px 8px; border-radius: 999px">Asesorías 1 a 1</span><span style="font-size: 14px; font-weight: 800; line-height: 1.3; letter-spacing: -0.01em">"Quiero que me lleves de la mano para crecer con mis redes sociales"</span></span><span aria-hidden="true" style="width: 30px; height: 30px; border-radius: 50%; background: rgb(95, 48, 115); color: rgb(255, 249, 231); display: flex; align-items: center; justify-content: center; font-size: 14px; font-weight: 900">→</span></a>
 </section>
 
-<section id="tienda" class="stack">
-  <h2>Tienda <span class="serif">low ticket</span></h2>
-  <p class="muted">Soluciones rápidas para problemas concretos.</p>
-  <div class="card" style="box-shadow:4px 4px 0 var(--lima);gap:8px">
-    <span class="badge" style="background:var(--lima);color:var(--crema)">Disponible</span>
-    <strong style="font-size:18px;font-weight:900;letter-spacing:-.03em">InstaCheck</strong>
-    <p class="desc">"No sé qué está frenando mi Instagram." Diagnóstico en 5 áreas con puntaje y una acción concreta para cada una.</p>
-    <a class="btn" data-link="instacheck" target="_blank" rel="noopener">Hacer mi InstaCheck · $27</a>
-  </div>
-</section>
-
-<section id="asesorias" class="stack">
-  <h2>Asesorías <span class="serif">1 a 1</span></h2>
-  <p class="muted">Por videollamada. Elige el paquete según dónde estás hoy.</p>
-  <div class="card">
-    <div class="price-row"><strong>Destrabe</strong><span>$197</span></div>
-    <p class="meta">1 sesión · 90 min</p>
-    <p class="desc">Para cuando estás atorada. Revisamos tu cuenta y sales con un plan de acción de 30 días.</p>
-    <a class="btn" data-link="destrabe" target="_blank" rel="noopener">Reservar mi espacio</a>
-  </div>
-  <div class="card" style="position:relative;background:var(--olivo);color:var(--crema);border:none;padding-top:20px;box-shadow:5px 5px 0 var(--lila)">
-    <span style="position:absolute;top:-12px;left:14px;background:var(--lavanda);color:var(--morado);font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:999px;transform:rotate(-3deg)">El más elegido</span>
-    <div class="price-row"><strong style="color:var(--lavanda)">Mapa de contenido</strong><span>$397</span></div>
-    <p class="meta" style="color:var(--lavanda)">2 sesiones · calendario de 1 mes · revisión de 3 guiones</p>
-    <p class="desc">Definimos qué publicar, para quién y con qué objetivo, y te llevas tu primer mes listo.</p>
-    <a class="btn" data-link="mapa" target="_blank" rel="noopener" style="background:var(--lavanda);color:var(--morado)">Reservar mi espacio</a>
-  </div>
-  <div class="card">
-    <div class="price-row"><strong>Acompañamiento 360</strong><span>$797 (2 pagos)</span></div>
-    <p class="meta">4 sesiones en 4 semanas · soporte por WhatsApp</p>
-    <p class="desc">Estrategia, guiones y hooks revisados semana a semana hasta que publiques con confianza.</p>
-    <a class="btn" data-link="acompanamiento360" target="_blank" rel="noopener">Reservar mi espacio</a>
-  </div>
-</section>
-
-<section id="marcas" style="background:var(--olivo);color:var(--crema);border-radius:18px;padding:24px 18px;box-shadow:6px 6px 0 var(--morado);display:flex;flex-direction:column;gap:14px">
-  <p style="font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--lavanda)">Marcas y agencias</p>
-  <h2 style="font-size:28px;line-height:1;color:var(--lavanda)">Hagamos algo <span class="serif" style="font-size:32px;color:var(--crema)">juntas</span></h2>
-  <p style="font-size:13px;line-height:1.45">Contenido en español sobre redes, creación y emprendimiento. Audiencia: <strong style="font-weight:800;color:var(--lavanda)">80% mujeres entre 25 y 35 años de México y Sudamérica</strong>.</p>
-  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px">
-    <div style="background:var(--crema);color:var(--morado);border-radius:12px;padding:12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px"><strong style="font-size:26px;font-weight:900;letter-spacing:-.04em;line-height:1">150K+</strong><span style="font-size:11px;font-weight:600;line-height:1.2">comunidad en redes</span></div>
-    <div style="background:var(--lima);color:var(--crema);border-radius:12px;padding:12px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px"><strong style="font-size:26px;font-weight:900;letter-spacing:-.04em;line-height:1">15+</strong><span style="font-size:11px;font-weight:600;line-height:1.2;max-width:130px">marcas con las que he trabajado</span></div>
-  </div>
-  <p style="font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--lavanda)">Han confiado en mí</p>
-  <div style="display:flex;flex-wrap:wrap;gap:6px">
-    <span style="font-size:12px;font-weight:800;padding:6px 10px;border:1.5px solid var(--lavanda);border-radius:8px">Manychat</span>
-    <span style="font-size:12px;font-weight:800;padding:6px 10px;border:1.5px solid var(--lavanda);border-radius:8px">CapCut</span>
-    <span style="font-size:12px;font-weight:800;padding:6px 10px;border:1.5px solid var(--lavanda);border-radius:8px">Suno</span>
-    <span style="font-size:12px;font-weight:800;padding:6px 10px;border:1.5px solid var(--lavanda);border-radius:8px">Amaran</span>
-    <span style="font-size:12px;font-weight:800;padding:6px 10px;border:1.5px solid var(--lavanda);border-radius:8px">Temu</span>
-    <span style="font-size:12px;font-weight:600;padding:6px 10px;color:var(--lavanda)">y más</span>
-  </div>
-  <a href="mailto:paodigital7@gmail.com?subject=Colaboraci%C3%B3n%20con%20%40paoc.digital" style="display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;background:var(--crema);color:var(--morado);text-decoration:none;padding:14px;border-radius:12px"><strong style="font-size:16px;font-weight:900">Escríbeme para una colab →</strong><span style="font-size:12px;font-weight:600;color:var(--olivo)">paodigital7@gmail.com</span></a>
-</section>
-
-<footer style="display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;border-top:2px dashed var(--lila);padding-top:16px">
-  <strong style="font-size:15px;font-weight:900;letter-spacing:-.03em">Pao <span class="serif" style="font-size:17px">Digital</span></strong>
-  <span style="font-size:11px;color:var(--olivo)">paodigital.net</span>
+<footer style="display:flex;flex-direction:column;align-items:center;gap:4px;text-align:center;padding-top:4px">
+<strong style="font-size:15px;font-weight:900;letter-spacing:-0.03em">Pao Digital</strong>
+<span style="font-size:11px;color:#485940">paodigital.net</span>
 </footer>
 
 </main>
 </div>
-
-<script src="/config.js"></script>
-<script>
-// Botones: toman su link de config.js; si está vacío, se ocultan
-document.querySelectorAll("[data-link]").forEach(function (a) {
-  var url = (window.LINKS || {})[a.dataset.link];
-  if (url) a.href = url; else a.hidden = true;
-});
-
-// Formularios -> /api/suscribir -> Systeme.io
-document.querySelectorAll("form[data-lista]").forEach(function (form) {
-  var btn = form.querySelector("button");
-  var msg = form.querySelector(".msg");
-  form.addEventListener("submit", function (e) {
-    e.preventDefault();
-    msg.textContent = "";
-    btn.disabled = true;
-    var texto = btn.textContent;
-    btn.textContent = "Enviando…";
-    fetch("/api/suscribir", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        lista: form.dataset.lista,
-        nombre: form.nombre.value,
-        email: form.email.value,
-        website: form.website.value
-      })
-    })
-      .then(function (r) { return r.json().then(function (d) { return { ok: r.ok && d.ok, d: d }; }); })
-      .then(function (res) {
-        if (res.ok) { form.classList.add("done"); return; }
-        msg.textContent = (res.d && res.d.error === "Revisa tu correo") ? "Revisa que tu correo esté bien escrito." : "Algo falló. Intenta de nuevo en un momento.";
-      })
-      .catch(function () { msg.textContent = "Algo falló. Intenta de nuevo en un momento."; })
-      .finally(function () { btn.disabled = false; btn.textContent = texto; });
-  });
-});
-</script>
 </body>
 </html>
